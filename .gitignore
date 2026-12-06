@@ -1,0 +1,5 @@
+.venv1/
+venv/
+__pyscache__/
+*.pyc
+student.db
